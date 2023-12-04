@@ -9,9 +9,9 @@ Meie veebilehe eesmärgiks on veebilehe külastajatele tutvustada erinevaid vide
 * Egert Koppel
 
 ## Tööjaotus
-Veebilehe pealehe eest vastutas Anton 
-Vahelehtede disaini eest vastutas Karl
-Sisu eest vastutas Egert
+Veebilehe pealehe eest vastutas Anton, 
+Vahelehtede disaini eest vastutas Karl,
+Sisu eest vastutas Egert.
 Need olid kõigest alad, mille eest keegi vastutas. Vajadusel aitasime üksteist ning kõik andsid mingisuguse panuse igasse valdkonda.
 Iganädalasi koosolekuid planeerisid ja viisid läbi kõik. 
 
