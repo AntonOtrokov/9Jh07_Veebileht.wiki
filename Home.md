@@ -1,12 +1,12 @@
 # Tere tulemast 9Jh07_Veebilehe wikisse!
 
-##Veebilehe eesmärk
+## Veebilehe eesmärk
 Meie veebilehe eesmärgiks on veebilehe külastajatele tutvustada erinevaid videomänge ning anda ka natukene omapoolset tagasisidet tutvustatud mängude kohta. Loodetavasti aitame veebilehe külastajal valida omale järgmise mängu, millesse tasub oma aega panustada.
 
-##Veebilehe loojateks 
+## Veebilehe loojateks 
 Anton Otrokov, Karl Aleksander Kaplinski ja Egert Koppel
 
-##Tööjaotus
+## Tööjaotus
 Veebilehe pealehe eest vastutas Anton 
 Vahelehtede disaini eest vastutas Karl
 Sisu eest vastutas Egert
