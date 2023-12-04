@@ -3,8 +3,10 @@
 ## Veebilehe eesmärk
 Meie veebilehe eesmärgiks on veebilehe külastajatele tutvustada erinevaid videomänge ning anda ka natukene omapoolset tagasisidet tutvustatud mängude kohta. Loodetavasti aitame veebilehe külastajal valida omale järgmise mängu, millesse tasub oma aega panustada.
 
-## Veebilehe loojateks 
-Anton Otrokov, Karl Aleksander Kaplinski ja Egert Koppel
+## Veebilehe loojad 
+* Anton Otrokov
+* Karl Aleksander Kaplinski
+* Egert Koppel
 
 ## Tööjaotus
 Veebilehe pealehe eest vastutas Anton 
